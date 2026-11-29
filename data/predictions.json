@@ -1,31 +1,11 @@
 {
-  "generatedAt": "2026-11-28T17:26:53.380836+00:00",
+  "generatedAt": "2026-11-29T17:30:28.243817+00:00",
   "competition": "Brasileirão Série A",
   "model": "poisson-v3-home_away_splits-recent_form-streak-h2h",
   "leagueAvgGoals": 1.33,
   "leagueAvgHomeGoals": 1.53,
   "leagueAvgAwayGoals": 1.13,
   "matches": [
-    {
-      "id": 555101,
-      "utcDate": "2026-11-29T00:00:00Z",
-      "home": "Botafogo FR",
-      "away": "EC Bahia",
-      "matchday": 37,
-      "prediction": {
-        "xgHome": 1.33,
-        "xgAway": 1.33,
-        "probHome": 36.8,
-        "probDraw": 26.0,
-        "probAway": 37.2,
-        "likelyScore": "1-1",
-        "h2hMatchesConsidered": 10,
-        "homePosition": 14,
-        "awayPosition": 6,
-        "homeStreak": "1E",
-        "awayStreak": "1D"
-      }
-    },
     {
       "id": 555104,
       "utcDate": "2026-11-29T19:00:00Z",
@@ -179,7 +159,7 @@
         "probDraw": 31.7,
         "probAway": 29.9,
         "likelyScore": "1-0",
-        "h2hMatchesConsidered": 10,
+        "h2hMatchesConsidered": 0,
         "homePosition": 6,
         "awayPosition": 7,
         "homeStreak": "1D",
