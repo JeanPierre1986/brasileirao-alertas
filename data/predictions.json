@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T17:30:28.243817+00:00",
+  "generatedAt": "2026-11-30T22:07:39.355512+00:00",
   "competition": "Brasileirão Série A",
   "model": "poisson-v3-home_away_splits-recent_form-streak-h2h",
   "leagueAvgGoals": 1.33,
@@ -7,142 +7,22 @@
   "leagueAvgAwayGoals": 1.13,
   "matches": [
     {
-      "id": 555104,
-      "utcDate": "2026-11-29T19:00:00Z",
-      "home": "Coritiba FBC",
-      "away": "CR Flamengo",
-      "matchday": 37,
-      "prediction": {
-        "xgHome": 0.65,
-        "xgAway": 1.82,
-        "probHome": 12.7,
-        "probDraw": 21.8,
-        "probAway": 65.4,
-        "likelyScore": "0-1",
-        "h2hMatchesConsidered": 9,
-        "homePosition": 12,
-        "awayPosition": 1,
-        "homeStreak": "1V",
-        "awayStreak": "1E"
-      }
-    },
-    {
-      "id": 555109,
-      "utcDate": "2026-11-29T19:00:00Z",
-      "home": "EC Vitória",
-      "away": "Santos FC",
-      "matchday": 37,
-      "prediction": {
-        "xgHome": 1.42,
-        "xgAway": 1.21,
-        "probHome": 41.8,
-        "probDraw": 26.0,
-        "probAway": 32.1,
-        "likelyScore": "1-1",
-        "h2hMatchesConsidered": 7,
-        "homePosition": 13,
-        "awayPosition": 9,
-        "homeStreak": "2V",
-        "awayStreak": "1D"
-      }
-    },
-    {
-      "id": 555103,
-      "utcDate": "2026-11-29T21:30:00Z",
-      "home": "SC Corinthians Paulista",
-      "away": "Grêmio FBPA",
-      "matchday": 37,
-      "prediction": {
-        "xgHome": 1.38,
-        "xgAway": 0.68,
-        "probHome": 53.9,
-        "probDraw": 27.8,
-        "probAway": 18.3,
-        "likelyScore": "1-0",
-        "h2hMatchesConsidered": 10,
-        "homePosition": 15,
-        "awayPosition": 16,
-        "homeStreak": "1E",
-        "awayStreak": "1V"
-      }
-    },
-    {
-      "id": 555106,
-      "utcDate": "2026-11-29T21:30:00Z",
-      "home": "SC Internacional",
-      "away": "RB Bragantino",
-      "matchday": 37,
-      "prediction": {
-        "xgHome": 1.11,
-        "xgAway": 1.2,
-        "probHome": 33.8,
-        "probDraw": 28.2,
-        "probAway": 38.0,
-        "likelyScore": "1-1",
-        "h2hMatchesConsidered": 10,
-        "homePosition": 18,
-        "awayPosition": 8,
-        "homeStreak": "2D",
-        "awayStreak": "1V"
-      }
-    },
-    {
-      "id": 555107,
-      "utcDate": "2026-11-29T21:30:00Z",
-      "home": "Mirassol FC",
-      "away": "CA Paranaense",
-      "matchday": 37,
-      "prediction": {
-        "xgHome": 1.4,
-        "xgAway": 1.09,
-        "probHome": 44.0,
-        "probDraw": 26.7,
-        "probAway": 29.3,
-        "likelyScore": "1-1",
-        "h2hMatchesConsidered": 1,
-        "homePosition": 17,
-        "awayPosition": 5,
-        "homeStreak": "1D",
-        "awayStreak": "1V"
-      }
-    },
-    {
-      "id": 555100,
-      "utcDate": "2026-11-29T22:30:00Z",
-      "home": "CA Mineiro",
-      "away": "CR Vasco da Gama",
-      "matchday": 37,
-      "prediction": {
-        "xgHome": 1.29,
-        "xgAway": 1.1,
-        "probHome": 40.8,
-        "probDraw": 27.5,
-        "probAway": 31.6,
-        "likelyScore": "1-1",
-        "h2hMatchesConsidered": 10,
-        "homePosition": 7,
-        "awayPosition": 11,
-        "homeStreak": "2E",
-        "awayStreak": "1D"
-      }
-    },
-    {
       "id": 555110,
       "utcDate": "2026-12-03T00:30:00Z",
       "home": "CA Paranaense",
       "away": "São Paulo FC",
       "matchday": 38,
       "prediction": {
-        "xgHome": 1.52,
-        "xgAway": 1.08,
-        "probHome": 47.5,
-        "probDraw": 25.6,
-        "probAway": 26.9,
+        "xgHome": 1.49,
+        "xgAway": 1.12,
+        "probHome": 45.6,
+        "probDraw": 25.8,
+        "probAway": 28.6,
         "likelyScore": "1-1",
         "h2hMatchesConsidered": 10,
         "homePosition": 5,
-        "awayPosition": 10,
-        "homeStreak": "1V",
+        "awayPosition": 11,
+        "homeStreak": "1D",
         "awayStreak": "1V"
       }
     },
@@ -153,17 +33,17 @@
       "away": "CA Mineiro",
       "matchday": 38,
       "prediction": {
-        "xgHome": 1.03,
-        "xgAway": 0.87,
-        "probHome": 38.4,
-        "probDraw": 31.7,
-        "probAway": 29.9,
+        "xgHome": 1.32,
+        "xgAway": 0.72,
+        "probHome": 50.8,
+        "probDraw": 28.7,
+        "probAway": 20.5,
         "likelyScore": "1-0",
-        "h2hMatchesConsidered": 0,
+        "h2hMatchesConsidered": 10,
         "homePosition": 6,
-        "awayPosition": 7,
-        "homeStreak": "1D",
-        "awayStreak": "2E"
+        "awayPosition": 8,
+        "homeStreak": "1V",
+        "awayStreak": "1D"
       }
     },
     {
@@ -173,16 +53,16 @@
       "away": "Fluminense FC",
       "matchday": 38,
       "prediction": {
-        "xgHome": 1.22,
+        "xgHome": 1.13,
         "xgAway": 1.06,
-        "probHome": 39.6,
-        "probDraw": 28.4,
-        "probAway": 31.9,
+        "probHome": 37.3,
+        "probDraw": 29.2,
+        "probAway": 33.5,
         "likelyScore": "1-1",
         "h2hMatchesConsidered": 10,
-        "homePosition": 8,
+        "homePosition": 9,
         "awayPosition": 4,
-        "homeStreak": "1V",
+        "homeStreak": "1D",
         "awayStreak": "1D"
       }
     },
@@ -193,17 +73,17 @@
       "away": "SC Internacional",
       "matchday": 38,
       "prediction": {
-        "xgHome": 2.2,
-        "xgAway": 0.76,
-        "probHome": 70.2,
-        "probDraw": 18.2,
-        "probAway": 11.5,
-        "likelyScore": "2-0",
+        "xgHome": 2.0,
+        "xgAway": 0.83,
+        "probHome": 64.8,
+        "probDraw": 20.6,
+        "probAway": 14.6,
+        "likelyScore": "1-0",
         "h2hMatchesConsidered": 10,
         "homePosition": 3,
-        "awayPosition": 18,
+        "awayPosition": 17,
         "homeStreak": "5V",
-        "awayStreak": "2D"
+        "awayStreak": "1V"
       }
     },
     {
@@ -213,16 +93,16 @@
       "away": "Chapecoense AF",
       "matchday": 38,
       "prediction": {
-        "xgHome": 3.19,
-        "xgAway": 0.47,
-        "probHome": 88.4,
-        "probDraw": 8.2,
-        "probAway": 2.9,
+        "xgHome": 3.08,
+        "xgAway": 0.53,
+        "probHome": 86.5,
+        "probDraw": 9.3,
+        "probAway": 3.8,
         "likelyScore": "3-0",
         "h2hMatchesConsidered": 9,
         "homePosition": 1,
         "awayPosition": 20,
-        "homeStreak": "1E",
+        "homeStreak": "2E",
         "awayStreak": "1V"
       }
     },
@@ -233,17 +113,17 @@
       "away": "Mirassol FC",
       "matchday": 38,
       "prediction": {
-        "xgHome": 1.29,
-        "xgAway": 0.75,
-        "probHome": 49.1,
-        "probDraw": 29.0,
-        "probAway": 21.9,
+        "xgHome": 1.19,
+        "xgAway": 0.78,
+        "probHome": 45.7,
+        "probDraw": 30.2,
+        "probAway": 24.1,
         "likelyScore": "1-0",
         "h2hMatchesConsidered": 5,
-        "homePosition": 16,
-        "awayPosition": 17,
-        "homeStreak": "1V",
-        "awayStreak": "1D"
+        "homePosition": 18,
+        "awayPosition": 15,
+        "homeStreak": "1D",
+        "awayStreak": "1V"
       }
     },
     {
@@ -253,17 +133,17 @@
       "away": "Coritiba FBC",
       "matchday": 38,
       "prediction": {
-        "xgHome": 1.7,
-        "xgAway": 0.57,
-        "probHome": 64.8,
-        "probDraw": 23.1,
-        "probAway": 12.1,
+        "xgHome": 1.79,
+        "xgAway": 0.65,
+        "probHome": 64.9,
+        "probDraw": 22.2,
+        "probAway": 12.9,
         "likelyScore": "1-0",
         "h2hMatchesConsidered": 9,
         "homePosition": 2,
         "awayPosition": 12,
         "homeStreak": "1D",
-        "awayStreak": "1V"
+        "awayStreak": "1E"
       }
     },
     {
@@ -274,16 +154,16 @@
       "matchday": 38,
       "prediction": {
         "xgHome": 1.13,
-        "xgAway": 1.69,
-        "probHome": 25.7,
-        "probDraw": 24.1,
-        "probAway": 50.2,
+        "xgAway": 1.86,
+        "probHome": 23.0,
+        "probDraw": 22.7,
+        "probAway": 54.3,
         "likelyScore": "1-1",
-        "h2hMatchesConsidered": 3,
+        "h2hMatchesConsidered": 0,
         "homePosition": 19,
-        "awayPosition": 15,
+        "awayPosition": 14,
         "homeStreak": "2D",
-        "awayStreak": "1E"
+        "awayStreak": "1V"
       }
     },
     {
@@ -293,17 +173,17 @@
       "away": "Botafogo FR",
       "matchday": 38,
       "prediction": {
-        "xgHome": 1.44,
-        "xgAway": 0.84,
-        "probHome": 51.2,
-        "probDraw": 26.8,
-        "probAway": 22.0,
+        "xgHome": 1.69,
+        "xgAway": 0.88,
+        "probHome": 56.6,
+        "probDraw": 24.0,
+        "probAway": 19.3,
         "likelyScore": "1-0",
         "h2hMatchesConsidered": 10,
-        "homePosition": 9,
-        "awayPosition": 14,
-        "homeStreak": "1D",
-        "awayStreak": "1E"
+        "homePosition": 7,
+        "awayPosition": 16,
+        "homeStreak": "1V",
+        "awayStreak": "1D"
       }
     },
     {
@@ -313,17 +193,17 @@
       "away": "EC Vitória",
       "matchday": 38,
       "prediction": {
-        "xgHome": 2.26,
-        "xgAway": 1.31,
-        "probHome": 58.9,
-        "probDraw": 19.8,
-        "probAway": 21.3,
+        "xgHome": 2.37,
+        "xgAway": 1.22,
+        "probHome": 62.8,
+        "probDraw": 18.8,
+        "probAway": 18.4,
         "likelyScore": "2-1",
         "h2hMatchesConsidered": 10,
-        "homePosition": 11,
+        "homePosition": 10,
         "awayPosition": 13,
-        "homeStreak": "1D",
-        "awayStreak": "2V"
+        "homeStreak": "1V",
+        "awayStreak": "1D"
       }
     }
   ]
